@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #020617;
+    background: radial-gradient(circle at 50% 50%, #1e1b4b 0%, #020617 100%) !important;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+/* Immersive UI Custom Theme Classes */
+.immersive-panel-bg {
+  background: rgba(15, 23, 42, 0.85);
+  border-color: #334155;
+}
+
+.text-shadow-retro {
+  text-shadow: 4px 4px 0px #ef4444, -1px -1px 0px #3b82f6;
+}
+
+.text-shadow-main {
+  text-shadow: 2px 2px 0px #000;
+}
+
+.text-shadow-combo {
+  text-shadow: 4px 4px 0 #000, 0 0 20px rgba(239, 68, 68, 0.5);
+}
+
+.health-fill-amber {
+  background: linear-gradient(to bottom, #fbbf24, #d97706);
+  box-shadow: 0 0 15px rgba(251, 191, 36, 0.5);
+}
+
+.health-fill-red {
+  background: linear-gradient(to bottom, #ef4444, #991b1b);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+}
+
+.super-gauge-active {
+  background: linear-gradient(to bottom, #60a5fa, #2563eb);
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.8);
+}
+

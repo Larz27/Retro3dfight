@@ -1,0 +1,6 @@
+{
+  "name": "Retro 2D Fighting Game",
+  "description": "An action-packed, arcade-style 2D fighting game featuring custom characters, combo systems, special moves, interactive backgrounds, and an intelligent AI opponent built in React and HTML5 Canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
